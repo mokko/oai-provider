@@ -43,7 +43,12 @@
 						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKDeutscheDruckgraphik16Jh'">KK-Deutsche Druckgraphik 16.Jh.</xsl:when>
 						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKNiederlandischeDruckgraphik'">KK-Niederländische Druckgraphik</xsl:when>
 						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKGrunewald'">KK-Grunewald</xsl:when>
-						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKFranSpanEngDruckgraphik'">KK-Fran/Span/Eng Zeichnung</xsl:when>
+						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKBuchmalerei'">KK-Buchmalerei</xsl:when>
+						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKDeutscheDruckgraphik'">KK-Deutsche Druckgraphik</xsl:when>
+						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKDeutscheZeichnung'">KK-Deutsche Zeichnung</xsl:when>
+						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKFranSpanEngDruckgraphik'">KK-Fran/Span/Eng Druckgraphik</xsl:when>
+						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKFranSpanEngZeichnung'">KK-Fran/Span/Eng Zeichnung</xsl:when>
+						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKNiederlandischeZeichnung'">KK-Niederländische Zeichnung</xsl:when>
 						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKZusatzmagazin'">KK-Zusatzmagazin</xsl:when>
 						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKPlattenarchiv'">KK-Plattenarchiv</xsl:when>
 						<xsl:when test="z:systemField[@name eq '__orgUnit']/z:value eq 'KKBucherMappennach1800'">KK-Bücher Mappen nach 1800</xsl:when>
