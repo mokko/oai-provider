@@ -83,14 +83,6 @@
 			<target lang="de" name="extern">Bolz Sammlung</target>
 		</concept>
 		<concept>
-			<source type="Vorzugsbezeichnung" lang="de">KK-Bücher/Mappen nach 1800</source>
-			<target lang="de" name="extern">Bücher/Mappen nach 1800</target>
-		</concept>
-		<concept>
-			<source type="Vorzugsbezeichnung" lang="de">KK-Bücher/Mappen vor 1800</source>
-			<target lang="de" name="extern">Bücher/Mappen vor 1800</target>
-		</concept>		
-		<concept>
 			<source type="Vorzugsbezeichnung" lang="de">KK-Buchmalerei</source>
 			<target lang="de" name="extern">Buchmalerei</target>
 		</concept>		
